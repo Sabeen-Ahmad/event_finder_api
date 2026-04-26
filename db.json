@@ -1,0 +1,169 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Neon Nights Music Festival",
+      "category": "Music",
+      "date": "2025-05-10",
+      "time": "7:00 PM",
+      "location": "Karachi Expo Center",
+      "image_url": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800",
+      "distance": "2.3 km",
+      "description": "An electrifying night of live music featuring top artists from across Pakistan. Experience an unforgettable evening of sound, lights, and energy under the open sky."
+    },
+    {
+      "id": 2,
+      "title": "PSL Finals 2025",
+      "category": "Sports",
+      "date": "2025-05-15",
+      "time": "6:30 PM",
+      "location": "National Stadium, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800",
+      "distance": "5.1 km",
+      "description": "Watch the thrilling Pakistan Super League finals live in front of a roaring crowd. Two powerhouse teams battle it out for the championship trophy."
+    },
+    {
+      "id": 3,
+      "title": "Tech Innovators Summit",
+      "category": "Tech",
+      "date": "2025-05-20",
+      "time": "10:00 AM",
+      "location": "Pearl Continental, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800",
+      "distance": "3.8 km",
+      "description": "Join industry leaders and startup founders for a full-day summit on AI, mobile development, and the future of tech in Pakistan."
+    },
+    {
+      "id": 4,
+      "title": "Karachi Food Festival",
+      "category": "Food",
+      "date": "2025-05-25",
+      "time": "12:00 PM",
+      "location": "Seaview, DHA",
+      "image_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+      "distance": "7.2 km",
+      "description": "Sample dishes from over 50 restaurants and street food vendors. Live cooking competitions, family activities, and the best of Karachi's food scene."
+    },
+    {
+      "id": 5,
+      "title": "Art & Soul Exhibition",
+      "category": "Arts",
+      "date": "2025-06-01",
+      "time": "11:00 AM",
+      "location": "Frere Hall, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=800",
+      "distance": "1.9 km",
+      "description": "A curated exhibition showcasing works from emerging Pakistani artists across painting, sculpture, and digital media. Open to all art lovers."
+    },
+    {
+      "id": 6,
+      "title": "Marathon for a Cause",
+      "category": "Sports",
+      "date": "2025-06-05",
+      "time": "6:00 AM",
+      "location": "Beach Park, Clifton",
+      "image_url": "https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?w=800",
+      "distance": "4.5 km",
+      "description": "Participate in a 5K/10K charity marathon raising funds for underprivileged children's education. All fitness levels welcome."
+    },
+    {
+      "id": 7,
+      "title": "Sufi Night with Rahat Fateh Ali Khan",
+      "category": "Music",
+      "date": "2025-06-08",
+      "time": "8:00 PM",
+      "location": "Bagh-e-Jinnah, Lahore",
+      "image_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
+      "distance": "6.0 km",
+      "description": "An enchanting evening of Sufi devotional music performed by the legendary Rahat Fateh Ali Khan. A spiritual journey through qawwali and classical poetry under the stars."
+    },
+    {
+      "id": 8,
+      "title": "Startup Pitch Night Karachi",
+      "category": "Tech",
+      "date": "2025-06-12",
+      "time": "5:00 PM",
+      "location": "Invest2Innovate Hub, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800",
+      "distance": "2.8 km",
+      "description": "Watch emerging startups pitch their ideas to top investors and mentors. Network with entrepreneurs, developers, and VCs shaping Pakistan's startup ecosystem."
+    },
+    {
+      "id": 9,
+      "title": "Book Fair & Literary Festival",
+      "category": "Education",
+      "date": "2025-06-15",
+      "time": "10:00 AM",
+      "location": "University of Karachi",
+      "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800",
+      "distance": "9.1 km",
+      "description": "Browse thousands of books, attend author talks, and participate in literary discussions. A celebration of Urdu and English literature for all ages."
+    },
+    {
+      "id": 10,
+      "title": "Yoga & Wellness Retreat",
+      "category": "Wellness",
+      "date": "2025-06-18",
+      "time": "7:00 AM",
+      "location": "Creek Marina, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800",
+      "distance": "3.2 km",
+      "description": "A morning of guided yoga, meditation, and wellness workshops by certified instructors. Perfect for beginners and experienced practitioners alike."
+    },
+    {
+      "id": 11,
+      "title": "Photography Walk — Old City",
+      "category": "Arts",
+      "date": "2025-06-21",
+      "time": "8:00 AM",
+      "location": "Saddar, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800",
+      "distance": "4.0 km",
+      "description": "Join fellow photographers on a guided walk through Karachi's historic Saddar district. Capture the architecture, culture, and street life of the old city."
+    },
+    {
+      "id": 12,
+      "title": "Inter-University Coding Hackathon",
+      "category": "Tech",
+      "date": "2025-06-25",
+      "time": "9:00 AM",
+      "location": "FAST-NUCES, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800",
+      "distance": "5.5 km",
+      "description": "A 24-hour hackathon bringing together university students to build innovative solutions for real-world problems. Cash prizes and internship opportunities for top teams."
+    },
+    {
+      "id": 13,
+      "title": "Children's Science Fair",
+      "category": "Education",
+      "date": "2025-06-28",
+      "time": "10:00 AM",
+      "location": "Pakistan Science Museum, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1532094349884-543559373025?w=800",
+      "distance": "6.7 km",
+      "description": "An interactive science fair with experiments, robotics demos, and STEM workshops designed for children aged 6–16. Ignite curiosity and a love for science."
+    },
+    {
+      "id": 14,
+      "title": "Summer Night Bazaar",
+      "category": "Food",
+      "date": "2025-07-01",
+      "time": "6:00 PM",
+      "location": "Dolmen Mall Clifton, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800",
+      "distance": "3.5 km",
+      "description": "A vibrant open-air bazaar featuring street food, handicrafts, live performances, and local artisans. The perfect summer evening outing for families and friends."
+    },
+    {
+      "id": 15,
+      "title": "Football League Finals",
+      "category": "Sports",
+      "date": "2025-07-05",
+      "time": "5:00 PM",
+      "location": "KPT Sports Complex, Karachi",
+      "image_url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800",
+      "distance": "8.3 km",
+      "description": "The most anticipated football match of the season. Two city rivals go head-to-head in front of thousands of passionate fans. Come support your team!"
+    }
+  ]
+}
